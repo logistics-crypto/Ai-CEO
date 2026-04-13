@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "CEO Executive Pulse",
+    "slug": "ceo-executive-pulse",
+    "scheme": "ceo-executive-pulse",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
