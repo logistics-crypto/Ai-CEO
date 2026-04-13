@@ -1,0 +1,8 @@
+[project]
+id = "ceo-executive-pulse"
+
+[functions.parse-command]
+verify_jwt = true
+
+[functions.process-document]
+verify_jwt = true
